@@ -17,6 +17,12 @@ export const site = {
       height: 1024,
     },
     {
+      src: "/hero-work.jpg",
+      alt: "Software engineering at work",
+      width: 728,
+      height: 596,
+    },
+    {
       src: "/hero-cave.jpg",
       alt: "Caving in a narrow passage with headlamp",
       width: 768,
