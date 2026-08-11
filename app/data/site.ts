@@ -9,6 +9,44 @@ export const site = {
   social: {
     linkedin: "https://www.linkedin.com/in/truchane",
   },
+  heroPhotos: [
+    {
+      src: "/hero-portrait.jpg",
+      alt: "Elizabeth Truchan in NCRC and BAMRU rescue gear",
+      width: 768,
+      height: 1024,
+    },
+    {
+      src: "/hero-cave.jpg",
+      alt: "Caving in a narrow passage with headlamp",
+      width: 768,
+      height: 1024,
+    },
+    {
+      src: "/hero-field.jpg",
+      alt: "Cave rescue training briefing in the field",
+      width: 771,
+      height: 1024,
+    },
+    {
+      src: "/hero-climbing.jpg",
+      alt: "Technical climbing on a limestone cliff with rescue rope",
+      width: 768,
+      height: 1024,
+    },
+    {
+      src: "/hero-drone.jpg",
+      alt: "Operating a search drone on a BAMRU mountain rescue mission",
+      width: 1024,
+      height: 768,
+    },
+    {
+      src: "/hero-canyoneering.jpg",
+      alt: "Rappelling through a slot canyon",
+      width: 768,
+      height: 1024,
+    },
+  ],
   about: {
     paragraphs: [
       "I'm a senior software engineer and lead with hands-on expertise in distributed systems, platform safety, and full-stack development. I've spent years building real-time moderation and communication infrastructure at Roblox, mentoring engineers, and driving cross-functional alignment across Legal, Product, and Trust & Safety.",

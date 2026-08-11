@@ -5,15 +5,34 @@ export function Hero() {
   return (
     <section className="mx-auto max-w-5xl px-6 pb-20 pt-24 md:pb-28 md:pt-32">
       <div className="flex flex-col gap-10 md:flex-row md:items-center md:gap-12 lg:gap-16">
-        <div className="mx-auto w-full max-w-xs shrink-0 overflow-hidden rounded-2xl border border-border md:mx-0 md:max-w-[17rem] lg:max-w-xs">
-          <Image
-            src="/hero-cave.jpg"
-            alt="Caving in a narrow passage with headlamp"
-            width={768}
-            height={1024}
-            priority
-            className="h-auto w-full object-cover object-center"
-          />
+        <div className="mx-auto w-full max-w-xs shrink-0 md:mx-0 md:max-w-[17rem] lg:max-w-xs">
+          <div className="overflow-hidden rounded-2xl border border-border">
+            <div
+              className="flex snap-x snap-mandatory overflow-x-auto scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              aria-label="Photo gallery — scroll horizontally to browse"
+            >
+              {site.heroPhotos.map((photo, index) => (
+                <div
+                  key={photo.src}
+                  className="w-full shrink-0 snap-center"
+                >
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={photo.width}
+                    height={photo.height}
+                    priority={index === 0}
+                    className="aspect-[3/4] h-auto w-full object-cover object-center"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+          {site.heroPhotos.length > 1 && (
+            <p className="mt-2 text-center text-xs text-muted">
+              Scroll to see more →
+            </p>
+          )}
         </div>
 
         <div className="min-w-0 flex-1">
